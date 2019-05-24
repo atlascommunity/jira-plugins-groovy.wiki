@@ -226,3 +226,7 @@ def class HistoryActivityForDaysReportCreater{
 ```
 </p>
 </details>
+
+Do not forget to tick the html rendering
+
+![](https://cloclo22.datacloudmail.ru/weblink/view/2zh7/DJJAH14Pk?etag=843E65C095CA5B25F849FA03D9BD80AD0EAB590A&key=570edec09a5ad861d6f2f0b927a2a4fe96afe4a9)

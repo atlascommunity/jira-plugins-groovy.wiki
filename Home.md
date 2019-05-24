@@ -1,1 +1,12 @@
-Welcome to the jira-plugins-groovy wiki!
+**MyGroovy** is a free open source plugin for Jira. Designed to expand the functionality of the amazing tasktracker from Atlassian. With skillful use, it can replace more than 90% of plug-ins on the atlassian marketplace.
+
+* [Console](https://github.com/atlascommunity/jira-plugins-groovy/wiki/Console)
+* Admin scripts
+* Workflow script registry
+* Listeners
+* REST endpoints
+* Scripted fields
+* Scheduled tasks
+* JQL function
+* Global objects
+* Audit log

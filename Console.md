@@ -2,6 +2,8 @@
 
 * [**Building custom reports**](#the-best-tool-for-building-custom-reports)
 
+* [**One-time scripts**](#one-time-launch-of-service-scripts)
+
 
 
 
@@ -242,3 +244,36 @@ def class HistoryActivityForDaysReportCreater{
 Do not forget to tick the html rendering
 
 ![](https://cloclo22.datacloudmail.ru/weblink/view/2zh7/DJJAH14Pk?etag=843E65C095CA5B25F849FA03D9BD80AD0EAB590A&key=570edec09a5ad861d6f2f0b927a2a4fe96afe4a9)
+
+
+
+
+## One-time launch of service scripts.
+
+You can make a request to the REST API, you can clear the issue history :), or you can re-index a couple of tasks after the recent failure of the Data Center
+
+<details>
+<summary>
+Issue reindex code example
+</summary>
+<p>
+
+```groovy
+import com.atlassian.jira.component.ComponentAccessor
+import com.atlassian.jira.issue.index.IssueIndexingService
+
+@WithParam(displayName='issueKey', type=ParamType.STRING)
+String issueKey
+
+reIndex(ComponentAccessor.issueManager.getIssueObject(issueKey))
+
+def reIndex(issue){
+  def issueIndexingService = ComponentAccessor.getComponent(IssueIndexingService)
+  issueIndexingService.reIndex(issue)
+  return 'Done'
+}
+```
+</p>
+</details>
+
+

@@ -2,6 +2,17 @@ In this module, we have compiled several commonly used scripts for you. This is 
 
 # BUILT-IN Scripts
 
+* [**Add dashboard to favourites**](#add-dashboard-to-favourites)
+* [**Clear MyGroovy cache**](#clear-mygroovy-cache)
+* [**Fix resolution**](#find-script-by-uuid)
+* [**Recent errors**](#recent-errors)
+* [**Switch user**](#switch-user)
+* [**Transfer dashboard and filter ownership**](#transfer-dashboard-and-filter-ownership)
+
+
+
+
+
 ## **Add dashboard to favourites**
 
   The name of the function speaks for itself; you can add any dashboard to your user or group of users.

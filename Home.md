@@ -8,5 +8,5 @@
 * Scripted fields
 * Scheduled tasks
 * JQL function
-* Global objects
+* [Global objects](https://github.com/atlascommunity/jira-plugins-groovy/wiki/Global-objects)
 * Audit log

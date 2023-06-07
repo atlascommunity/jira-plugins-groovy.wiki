@@ -1,3 +1,30 @@
+## Inject to Global Object script
+```
+package ru.mail.jira.scripts.go
+
+import ru.mail.jira.plugins.groovy.GroovyScriptGlobalObjectService
+
+import ru.mail.jira.plugins.groovy.api.script.PluginModule
+import ru.mail.jira.scripts.go.GlobalObject
+
+import com.atlassian.jira.component.ComponentAccessor
+import com.atlassian.jira.user.ApplicationUser
+
+public class GlobalObjectWithDependency {
+    private final GroovyScriptGlobalObjectService injectedGo;
+
+    public GlobalObjectWithDependency(@PluginModule GroovyScriptGlobalObjectService go) {
+        this.go = go;
+    }
+
+    ApplicationUser getAdmin() {
+        return injectedGo.getAdmin()
+    }
+}
+```
+
+## Docs
+
 ```
 package ru.mail.jira.plugins.groovy;
 

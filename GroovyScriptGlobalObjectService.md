@@ -13,8 +13,8 @@ import com.atlassian.jira.user.ApplicationUser
 public class GlobalObjectWithDependency {
     private final GroovyScriptGlobalObjectService injectedGo;
 
-    public GlobalObjectWithDependency(@PluginModule GroovyScriptGlobalObjectService go) {
-        this.go = go;
+    public GlobalObjectWithDependency(@PluginModule GroovyScriptGlobalObjectService injectedGo) {
+        this.injectedGo = injectedGo;
     }
 
     ApplicationUser getAdmin() {
